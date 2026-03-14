@@ -1,0 +1,23 @@
+1. package.json scripts ichida dasturimiz ishga tushurishimiz uchun kerakli kodlarni yozamiz! '!m' - start: 'node app.js'  terminalga 'npm run start' deb yozish kerak.
+2.file va kutubxonalarni yuklab olishda packageJ ichida 'type:commonjs' qilingan bu default bo'ladi va "const express = require('express)" qilanadi va zamoniviy usuli bor "module" bunda "import 'express' from express" qilib yuklaydi bunda. 
+3. hohlagan sitega kirganimizda site 1-bo'lib backendga GET so'rov yuboradi. POST esa front bilan integratsiya bo'lgandan keyingina ishlaydi.
+4. request - so'rovni front yuboradi, response- bu backend qaytaradi 
+5.  domin    port          endpoint -  hisoblanadi va aynan shu yerdagi 'API'-hisoblanadi. 
+    http://localhost:8080/api/auth  'api'-prefeks deb nomlanadi shu boshlanish qismini 
+
+6.nodemon - bu backend'ni to'xtovsiz ishlashini taminlovchi serves.  
+7. app.get('/') res.send qilib javob yuborsak shunda '/' ushbu endpointga kirganda shu zahoti so'rov ketadi. va natijada bizga nima yuborsak ko'ramiz!
+8. res.json({message: 'Hello'}) - ushbu holatda yuborsak json qilib yuborgan bo'lamiz
+9. biz o'zimiz statuslarni ham yuborsak bo'ladi. "res.status(404).json({message: 'Hello AKobir!'})" consoleni ochsak shu nom ostida xatolik bo'layotganini ko'rsatadi.
+10. post qilinganda uni 'req' kelayotgan datani ushlab uni ishga tushurishimiz kerak. bu uchun bizga "app.post" bilan ishlashimiz kerak. "req.body.firstName" - bu orqali front yuborgan ma'lumotni ushlasak bo'ladi
+11. "delete" methodi aynan hozirda 'id/'dan keyin keladigan har qanday narsa uchun ishlaydigan qilsak bo'ladi. natijada uni o'chirildi degan xabar chiqarsak bo'ladi.
+12: "put" bu method ma'lumotlar bazasidagi ma'lumotni o'zgartirib beradi.
+{
+    "id": "232",
+    "body": {
+        "firsName": "Abdurahim"
+    }
+} - ushbu holatda id'ni o'qishini va body orqali o'zgartirish kiritshga sozlash mumkin. 
+
+
+13: Ma'lumotlar bazasi bilan ishlash. bunda avvalo 'model'  yaratib olishimiz kerak ekan.
